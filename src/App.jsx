@@ -7,6 +7,7 @@ import NotFound from './pages/not-found/notFound'
 import Navbar from './components/navbar/navbar'
 import './App.css'
 import Movies from './pages/movies/movies'
+import MovieDetail from './pages/movie-detail/movieDetail'
 
 function App() {
 
@@ -21,6 +22,7 @@ function App() {
           <Route path="/peliculas" element={<Movies movies={MOVIES} />} />
           <Route path="/sobre-nosotros" element={<About />} />
           <Route path="/cartelera" element={<Navigate to="/peliculas" replace />} />
+          <Route path="/peliculas/:movieId" element={<MovieDetail movies={MOVIES} />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

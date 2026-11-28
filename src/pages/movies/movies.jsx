@@ -1,3 +1,5 @@
+import { Link } from "react-router"
+
 function Movies({ movies }) {
   return (
     <div>
@@ -9,6 +11,7 @@ function Movies({ movies }) {
             <div className="poster">{movie.poster}</div>
             <h3>{movie.title}</h3>
             <p>{movie.year}</p>
+            <Link to={`/peliculas/${movie.id}`}>Ver más detalles</Link>
           </div>
         ))}
       </div>
