@@ -1,0 +1,62 @@
+export const GENRES = [
+  { id: 'animacion', label: 'Animación' },
+  { id: 'ciencia-ficcion', label: 'Ciencia ficción' },
+  { id: 'drama', label: 'Drama' },
+];
+
+export const MOVIES = [
+  {
+    id: 1,
+    title: 'El viaje de Chihiro',
+    year: 2001,
+    director: 'Hayao Miyazaki',
+    genre: 'animacion',
+    poster: '🐉',
+    synopsis: 'Una niña se queda atrapada en un mundo de espíritus y tiene que trabajar en una casa de baños para salvar a sus padres.',
+  },
+  {
+    id: 2,
+    title: 'Origen',
+    year: 2010,
+    director: 'Christopher Nolan',
+    genre: 'ciencia-ficcion',
+    poster: '🌀',
+    synopsis: 'Un ladrón que roba secretos entrando en los sueños de la gente recibe un encargo al revés: plantar una idea.',
+  },
+  {
+    id: 3,
+    title: 'Parásitos',
+    year: 2019,
+    director: 'Bong Joon-ho',
+    genre: 'drama',
+    poster: '🪨',
+    synopsis: 'Una familia sin trabajo se va colando, uno a uno, en la casa de una familia rica.',
+  },
+  {
+    id: 4,
+    title: 'Toy Story',
+    year: 1995,
+    director: 'John Lasseter',
+    genre: 'animacion',
+    poster: '🤠',
+    synopsis: 'Los juguetes de un niño cobran vida cuando nadie mira, y el favorito tiene un rival nuevo.',
+  },
+  {
+    id: 5,
+    title: 'Interstellar',
+    year: 2014,
+    director: 'Christopher Nolan',
+    genre: 'ciencia-ficcion',
+    poster: '🚀',
+    synopsis: 'Un grupo de astronautas cruza un agujero de gusano para buscar un planeta donde pueda vivir la humanidad.',
+  },
+  {
+    id: 6,
+    title: 'La vida es bella',
+    year: 1997,
+    director: 'Roberto Benigni',
+    genre: 'drama',
+    poster: '🎈',
+    synopsis: 'Un padre convierte un campo de concentración en un juego para proteger a su hijo.',
+  },
+];

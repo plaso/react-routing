@@ -1,0 +1,74 @@
+/* src/App.css */
+.Navbar {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  padding: 12px 24px;
+  background: #1e1b4b;
+}
+
+.Navbar a {
+  color: #c7d2fe;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.Navbar a.active {
+  color: white;
+  border-bottom: 2px solid white;
+}
+
+.page {
+  max-width: 720px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filters button {
+  padding: 6px 12px;
+  font-size: 15px;
+  cursor: pointer;
+  border: 1px solid #a5b4fc;
+  border-radius: 999px;
+  background: white;
+}
+
+.filters button.selected {
+  background: #4338ca;
+  color: white;
+}
+
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.movie-card {
+  padding: 16px;
+  background: white;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.movie-card a {
+  color: #312e81;
+  font-weight: bold;
+}
+
+.poster {
+  font-size: 56px;
+}
+
+.MovieDetailPage {
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+}
