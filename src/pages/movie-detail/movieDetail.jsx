@@ -27,6 +27,8 @@ function MovieDetail({ movies }) {
 
       <p>{movie.synopsis}</p>
 
+
+      <Link to={`/peliculas?genero=${movie.genre}`}>Ver más películas de este género</Link><br />
       <Link to="/peliculas">Volver a la lista</Link>
     </div>
   )

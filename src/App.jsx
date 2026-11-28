@@ -1,5 +1,5 @@
 import { Routes, Route, Navigate } from 'react-router'
-import { GENRES, MOVIES } from './data/movies'
+import { MOVIES } from './data/movies'
 // import MOVIES_JSON from './data/movies.json'
 import About from './pages/about/about'
 import Home from './pages/home/home'
